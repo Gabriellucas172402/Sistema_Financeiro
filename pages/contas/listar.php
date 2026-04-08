@@ -29,23 +29,23 @@ if (!isset($_SESSION['usuario'])) {
     </thead>
     <tbody>
         <?php foreach ($contas as $conta): ?>
-            <tr>
-                <td><?php echo $conta['id']; ?></td>
-                <td><?php echo $conta['descricao']; ?></td>
-                <td>R$ <?php echo number_format($conta['valor'], 2, ',', '.'); ?></td>
-                <td>
-                    <span class="badge <?php echo ($conta['tipo'] == 'Pagar') ? 'bg-danger' : 'bg-success'; ?>">
-                        <?php echo $conta['tipo']; ?>
-                    </span>
-                </td>
-                <td><?php echo $conta['status']; ?></td>
-                <td>
-                    <a href="#" class="btn btn-sm btn-warning">Editar</a>
-                    <a href="#" class="btn btn-sm btn-danger">Excluir</a>
-                </td>
-            </tr>
-        <?php endforeach; ?>
-    </tbody>
+    <tr>
+ <td><?php echo $conta['id']; ?></td>
+<td><?php echo $conta['descricao']; ?></td>
+ <td>R$ <?php echo number_format($conta['valor'], 2, ',', '.'); ?></td>
+ <td>
+<span class="badge <?php echo ($conta['tipo'] == 'Pagar') ? 'bg-danger' : 'bg-success'; ?>">
+    <?php echo $conta['tipo']; ?>
+        </span>
+</td>
+  <td><?php echo $conta['status']; ?></td>
+<td>
+ <a href="#" class="btn btn-sm btn-warning">Editar</a>
+<a href="#" class="btn btn-sm btn-danger">Excluir</a>
+   </td>
+  </tr>
+ <?php endforeach; ?>
+ </tbody>
 </table>
 
 <?php include "../../includes/footer.php"; ?>
